@@ -24,7 +24,7 @@ Before each session, run `git pull` in the course folder to get the new material
 | 2 | 3h | Tabular RL: Monte Carlo, TD, SARSA, Q-learning | [`session-2/`](session-2/) |
 | 3 | 3h | Function approximation: from Q-learning to DQN | [`session-3/`](session-3/) |
 | 4 | 3h | Policy gradient: from REINFORCE to actor-critic | [`session-4/`](session-4/) |
-| 5 | 3h | PPO: proximal policy optimization, and RL for LLMs | coming soon |
+| 5 | 3h | PPO: proximal policy optimization, and RL for LLMs | [`session-5/`](session-5/) |
 
 Session 5 ends with a **LunarLander leaderboard**.
 To see where we are going, try the demo agent of Session 1: [`session-1/demo/`](session-1/demo/).
@@ -50,6 +50,13 @@ To see where we are going, try the demo agent of Session 1: [`session-1/demo/`](
   (needs a free Hugging Face account, and `huggingface_hub` and `imageio[ffmpeg]`, now in `setup/requirements.txt`).
 - **Optional** (Sutton & Barto): [`session-4/short_corridor_exo.py`](session-4/short_corridor_exo.py)
   (Example 13.1 and Figure 13.2: REINFORCE with and without a baseline).
+
+### Session 5 exercises
+
+- **In class:** [`session-5/s5_ppo.ipynb`](session-5/s5_ppo.ipynb), PPO from scratch on **LunarLander**.
+  🟢 Core: Parts 0–3 (GAE, the clipped loss, train PPO). 🟠 Stretch: Part 4 (no clip, 1 epoch, $\lambda = 0$: what matters most?).
+- **The leaderboard:** Part 5, train longer and push your agent to the Hugging Face Hub. All the agents of the class are listed at
+  [huggingface.co/models?other=lyon2-rl-atelier](https://huggingface.co/models?other=lyon2-rl-atelier): the best score wins.
 
 ## Notebooks
 
