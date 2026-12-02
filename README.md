@@ -23,9 +23,10 @@ Before each session, run `git pull` in the course folder to get the new material
 | 1 | 2h | MDPs, Bellman equations, value iteration on FrozenLake | [`session-1/`](session-1/) |
 | 2 | 3h | Tabular RL: Monte Carlo, TD, SARSA, Q-learning | [`session-2/`](session-2/) |
 | 3 | 3h | Function approximation: from Q-learning to DQN | [`session-3/`](session-3/) |
-| 4 | 4h | Policy gradient, PPO, RL for LLMs | coming soon |
+| 4 | 3h | Policy gradient: from REINFORCE to actor-critic | [`session-4/`](session-4/) |
+| 5 | 3h | PPO: proximal policy optimization, and RL for LLMs | coming soon |
 
-Session 4 ends with a **LunarLander leaderboard**.
+Session 5 ends with a **LunarLander leaderboard**.
 To see where we are going, try the demo agent of Session 1: [`session-1/demo/`](session-1/demo/).
 
 ### Session 3 exercises
@@ -39,6 +40,16 @@ To see where we are going, try the demo agent of Session 1: [`session-1/demo/`](
 - **Optional** (Sutton & Barto), at home or if you finish early:
   [`session-3/baird_student.py`](session-3/baird_student.py) (Example 11.1, the deadly triad) and
   [`session-3/mountain_car_exo.py`](session-3/mountain_car_exo.py) (Example 10.1, tile coding).
+
+### Session 4 exercises
+
+- **In class:** [`session-4/s4_reinforce.ipynb`](session-4/s4_reinforce.ipynb), REINFORCE on **Acrobot**, a new environment.
+  🟢 Core: Parts 0–3 (sample an action, reward-to-go, the REINFORCE loss, a baseline). 🟠 Stretch: Part 4 (normalised returns).
+- **At home, before Session 5:** Part 5 of the notebook, train your agent on **LunarLander** and keep your score.
+  Optional: push it to the Hugging Face Hub to get a page with a video of your agent
+  (needs a free Hugging Face account, and `huggingface_hub` and `imageio[ffmpeg]`, now in `setup/requirements.txt`).
+- **Optional** (Sutton & Barto): [`session-4/short_corridor_exo.py`](session-4/short_corridor_exo.py)
+  (Example 13.1 and Figure 13.2: REINFORCE with and without a baseline).
 
 ## Notebooks
 

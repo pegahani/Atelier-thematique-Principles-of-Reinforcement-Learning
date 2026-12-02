@@ -9,3 +9,6 @@ pandas
 tqdm
 jupyterlab
 ipykernel
+# Sessions 4 and 5 (optional): push your agent to the Hugging Face Hub, with a video
+huggingface_hub
+imageio[ffmpeg]
