@@ -50,6 +50,8 @@ To see where we are going, try the demo agent of Session 1: [`session-1/demo/`](
   (needs a free Hugging Face account, and `huggingface_hub` and `imageio[ffmpeg]`, now in `setup/requirements.txt`).
 - **Optional** (Sutton & Barto): [`session-4/short_corridor_exo.py`](session-4/short_corridor_exo.py)
   (Example 13.1 and Figure 13.2: REINFORCE with and without a baseline).
+- **Solutions:** [`session-4/s4_reinforce_solution.ipynb`](session-4/s4_reinforce_solution.ipynb) and
+  [`session-4/short_corridor_sol.py`](session-4/short_corridor_sol.py) (the answers to its questions are at the top of the file).
 
 ### Session 5 exercises
 
